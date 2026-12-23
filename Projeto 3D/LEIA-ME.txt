@@ -1,0 +1,27 @@
+﻿CAMISAS DO RIO GRANDE - PROJETO 3D
+
+COMO ABRIR
+Dê dois cliques em "Abrir projeto 3D". Uma janela preta abre e o projeto aparece no navegador.
+Deixe a janela preta aberta enquanto usa. Para encerrar, feche a janela.
+
+COMO TROCAR UMA CAMISA PELA FOTO
+1. Vá na pasta Gremio ou Internacional, ao lado da pasta Projeto 3D.
+2. Salve a sua imagem por cima, com o mesmo nome (ex.: "Lanceiro - Lisa.png").
+3. Abra o projeto. Se já estiver aberto, a camisa atualiza sozinha em alguns segundos.
+
+A imagem precisa ter:
+- uma camisa só, com a frente à esquerda e as costas à direita;
+- as duas inteiras, sem corte nas mangas nem na barra;
+- fundo liso (o xadrez de "transparente" também funciona).
+Quanto maior a imagem, mais nítida fica a camisa 3D.
+
+OPÇÃO AVANÇADA: TROCAR A ESTAMPA ABERTA
+Em Estampas > Gremio ou Internacional há um arquivo de frente e um de costas para cada camisa.
+Use o "Molde em branco" como base (4096 x 3548 px). Dá mais nitidez que a foto.
+O que estiver perto do dourado #D6A650 fica metálico.
+
+QUAL IMAGEM VALE
+Se você trocar a foto e a estampa da mesma camisa, vale a mais nova.
+Para voltar à original, apague o arquivo que você colocou.
+
+"Salvar foto da camisa" gera uma imagem de frente e costas da camisa aberta, com " - 3D" no nome.
