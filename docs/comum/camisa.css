@@ -1,0 +1,41 @@
+:root{--bg:#f0b94a;--ink:#0d2233}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip;transition:background .5s,color .5s}
+h1,h2{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.08;margin:0}p{margin:0}
+button{font:500 16px/1.2 Rubik,system-ui,sans-serif;color:inherit;cursor:pointer}
+button:focus-visible,canvas:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+#topo{padding-top:14px}#topo a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink);font-weight:700;text-underline-offset:4px}#topo a::before{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 0 3px 3px;transform:rotate(45deg)}#topo a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#palco{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:8px 40px;align-items:center;padding-block:6px 44px}
+#quadro{position:relative;aspect-ratio:1;justify-self:center;width:min(100%,80vh)}
+#quadro::before{content:'';position:absolute;inset:-14%;background:radial-gradient(closest-side,color-mix(in srgb,var(--bg) 62%,#fff) 0,color-mix(in srgb,var(--bg) 88%,#fff) 55%,transparent 100%);opacity:.75;pointer-events:none}
+#quadro::after{content:'';position:absolute;left:24%;right:24%;bottom:7.2%;height:4.5%;border-radius:50%;background:radial-gradient(closest-side,rgb(0 0 0/.34),transparent);pointer-events:none}
+#quadro canvas{z-index:1;position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab;border-radius:24px}
+#quadro canvas:active{cursor:grabbing}
+#capa{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .35s}
+#gira{z-index:2;position:absolute;left:50%;bottom:0;translate:0 60%;transform:translateX(-50%);min-height:44px;padding:0 20px;border:0;border-radius:99px;background:var(--ink);color:var(--bg);font-weight:700;white-space:nowrap}
+#info,#topo{position:relative;z-index:1}
+#info h1{font-size:clamp(32px,4.4vw,50px)}
+#clube{font-weight:700;margin-bottom:6px}
+#hist{font-size:18px;line-height:1.45;margin:12px 0 18px;max-width:40ch}
+.nota{display:grid;grid-template-columns:8.6em 1fr 1.6em;gap:12px;align-items:center;margin:7px 0;font-weight:500}
+.nota i{height:12px;border-radius:9px;background:color-mix(in srgb,var(--ink) 18%,transparent);overflow:hidden}
+.nota i b{display:block;height:100%;background:var(--ink);border-radius:9px;transition:width .5s}
+.nota span:last-child{text-align:right;font-weight:700}
+#porque{margin-top:14px;max-width:46ch}
+#vars{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}#vars[hidden]{display:none}
+#vars button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px 0 7px;border:2px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:99px;background:none}
+#vars button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}#vars i{width:28px;height:28px;border-radius:50%;border:2px solid #fff}
+#abas{display:grid;grid-template-columns:minmax(0,1fr);gap:18px 28px;padding-bottom:28px}
+#abas h2{font:700 16px/1.2 Rubik,system-ui,sans-serif;margin-bottom:8px}
+#abas div div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(30%,128px),1fr));gap:8px}
+#abas button{border:0;border-radius:16px;padding:6px 4px 10px;background:color-mix(in srgb,var(--ink) 10%,transparent);font-size:14px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+#abas button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#abas img{width:min(100%,104px);aspect-ratio:1;display:block}
+#arq{margin-top:20px;padding-top:14px;border-top:2px solid color-mix(in srgb,var(--ink) 25%,transparent);font-size:15px}
+#aviso{font-weight:700;margin-top:6px}#aviso:empty{display:none}
+#salva{margin-top:12px;min-height:44px;padding:0 20px;border:2px solid var(--ink);border-radius:99px;background:none;font-weight:700}
+@media(max-width:640px){#palco{grid-template-columns:minmax(0,1fr)}#info{padding-top:30px}#abas button{font-size:13px}}
